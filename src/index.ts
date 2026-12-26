@@ -2,7 +2,7 @@ import { generatePlanWithGemini } from './gemini';
 import { generateIndianDietPlan } from './plan-generator.mjs';
 import type { Env, UserProfile } from './types';
 
-const DEFAULT_MODEL = 'gemini-2.5-flash';
+const DEFAULT_MODEL = 'gemini-4-hydrogen';
 const MAX_BODY_BYTES = 1_000_000;
 
 function getAllowedOrigins(env: Env): string[] {

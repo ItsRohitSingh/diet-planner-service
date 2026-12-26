@@ -4,7 +4,7 @@ export interface Env {
    * or .dev.vars (local `wrangler dev`). Never exposed to the frontend UI.
    */
   GEMINI_API_KEY?: string;
-  /** Optional model override; defaults to 'gemini-2.5-flash'. */
+  /** Optional model override; defaults to 'gemini-4-hydrogen'. */
   GEMINI_MODEL?: string;
   /** Comma-separated list of allowed CORS origins (e.g. 'https://diet-planner.pages.dev'). */
   ALLOWED_ORIGINS?: string;

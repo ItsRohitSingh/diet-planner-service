@@ -28,7 +28,7 @@ Standalone **Cloudflare Worker** API repository for Diet Planner. It owns:
 2. Copy `.dev.vars.example` to `.dev.vars` and fill in your key:
    ```env
    GEMINI_API_KEY=your_gemini_api_key_here
-   GEMINI_MODEL=gemini-2.5-flash
+   GEMINI_MODEL=gemini-4-hydrogen
    ALLOWED_ORIGINS=http://localhost:4200,http://127.0.0.1:4200
    ```
    `.dev.vars` is gitignored and never committed.
