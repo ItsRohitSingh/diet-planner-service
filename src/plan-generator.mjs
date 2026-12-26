@@ -1,5 +1,5 @@
 /**
- * DesiMacro Local Plan Engine
+ * Diet Planner Service Local Plan Engine
  * Generates culturally authentic, macro-balanced 7-day Indian diet plans
  * matching the exact DietPlanResponse TypeScript contract.
  *

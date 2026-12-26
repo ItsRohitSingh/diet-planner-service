@@ -132,7 +132,7 @@ export default {
             });
           } catch (err) {
             const message = err instanceof Error ? err.message : 'Unknown Gemini error';
-            console.warn('[DesiMacro Worker] Gemini call failed, using local engine fallback:', message);
+            console.warn('[Diet Planner Service] Gemini call failed, using local engine fallback:', message);
           }
         }
 

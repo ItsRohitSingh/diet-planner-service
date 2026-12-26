@@ -1,12 +1,12 @@
 export interface Env {
   /**
    * Secret environment variable injected via Cloudflare Worker secrets (production)
-   * or backend/.dev.vars (local `wrangler dev`). Never exposed to the frontend UI.
+   * or .dev.vars (local `wrangler dev`). Never exposed to the frontend UI.
    */
   GEMINI_API_KEY?: string;
   /** Optional model override; defaults to 'gemini-2.5-flash'. */
   GEMINI_MODEL?: string;
-  /** Comma-separated list of allowed CORS origins (e.g. 'https://desimacro.pages.dev'). */
+  /** Comma-separated list of allowed CORS origins (e.g. 'https://diet-planner.pages.dev'). */
   ALLOWED_ORIGINS?: string;
 }
 

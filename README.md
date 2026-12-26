@@ -1,6 +1,6 @@
-# DesiMacro Backend (Cloudflare Worker API)
+# Diet Planner Service (Cloudflare Worker API)
 
-Standalone **Cloudflare Worker** API repository for DesiMacro. It owns:
+Standalone **Cloudflare Worker** API repository for Diet Planner. It owns:
 
 - The master Gemini nutrition prompt ([`src/prompt.ts`](src/prompt.ts))
 - The `GEMINI_API_KEY` secret (read exclusively from Worker environment variables and sent via the `x-goog-api-key` header)
@@ -51,7 +51,7 @@ Standalone **Cloudflare Worker** API repository for DesiMacro. It owns:
    ```bash
    npm run secret:gemini
    ```
-2. Update `ALLOWED_ORIGINS` in [`wrangler.jsonc`](wrangler.jsonc) with your deployed frontend domain (for example `https://desimacro.pages.dev`).
+2. Update `ALLOWED_ORIGINS` in [`wrangler.jsonc`](wrangler.jsonc) with your deployed frontend domain (for example `https://diet-planner.pages.dev`).
 3. Deploy the Worker:
    ```bash
    npm run deploy
