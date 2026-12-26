@@ -57,3 +57,15 @@ Standalone **Cloudflare Worker** API repository for DesiMacro. It owns:
    npm run deploy
    ```
 4. Configure the separate frontend repository's `apiBaseUrl` with your deployed Worker URL.
+
+## GitHub Actions Deployment (Cloudflare Workers)
+
+The workflow [`.github/workflows/deploy-worker.yml`](.github/workflows/deploy-worker.yml) runs `typecheck` and `wrangler deploy --dry-run` on pull requests, and deploys to **Cloudflare Workers** on pushes to `main`.
+
+In GitHub **Settings → Secrets and variables → Actions → Secrets**, add:
+
+- `CLOUDFLARE_API_TOKEN` *(required)*: Cloudflare API token with the **Edit Cloudflare Workers** template permission.
+- `CLOUDFLARE_ACCOUNT_ID` *(optional)*: Your Cloudflare account ID (auto-detected if omitted and the token covers one account).
+- `GEMINI_API_KEY` *(optional)*: When set, the workflow syncs it as an encrypted Cloudflare Worker secret (`wrangler secret put GEMINI_API_KEY`). If omitted, any existing secret on the Worker is left untouched.
+
+Update `ALLOWED_ORIGINS` in [`wrangler.jsonc`](wrangler.jsonc) with your GitHub Pages origin (e.g. `https://<your-username>.github.io`).
